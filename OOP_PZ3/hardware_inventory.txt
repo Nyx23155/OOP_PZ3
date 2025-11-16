@@ -1,0 +1,32 @@
+COMPUTER:
+inventory_id="1"
+registered="2013/03/01"
+cpu="Intel Core i5-2500K"
+ram="2048"
+hdd="500"
+
+EMBEDDED_GSM:
+inventory_id="2"
+registered="2012/06/01"
+number="+380661234567"
+gsm_frequencies="900,1800"
+clock="412.2"
+
+MOBILE_PHONE:
+inventory_id="3"
+registered="2013/08/01"
+cpu="Qualcomm MSM8225"
+ram="512"
+hdd="0.5"
+number="+380957654321"
+gsm_frequencies="450,900,1800,1900"
+
+SERVER_COMPUTER:
+inventory_id="4"
+registered="2012/11/01"
+cpu="Intel Xeon E5-2620"
+ram="16384"
+hdd="4096"
+hdd_replication="4"
+network_id="00:AB:C2:51:39:8F"
+network_id="13:BC:02:88:FD:03"
